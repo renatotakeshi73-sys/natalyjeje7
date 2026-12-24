@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#08020f">
+
+    <title>Una Galaxia de Amor para Ti</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Fondo de estrellas -->
+    <div class="star-background" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="intro" id="intro">
+
+            <div class="intro-heart" aria-hidden="true">♡</div>
+
+            <p class="eyebrow">
+                UN UNIVERSO HECHO PARA TI
+            </p>
+
+            <h1>
+                Una Galaxia
+                <br>
+                <span>de Amor</span> para Ti
+            </h1>
+
+            <p class="birthday">
+                ✦ TE AMO MI VIDA ✦
+            </p>
+
+            <button class="primary-button" id="enterButton">
+                ENTRAR A NUESTRO UNIVERSO
+                <span>♥</span>
+            </button>
+
+            <p class="small-note">
+                Una pekeña galaxia, infinitos motivosh para amarte
+            </p>
+
+        </section>
+
+
+        <!-- UNIVERSO / GALAXIA -->
+        <section
+            class="universe is-hidden"
+            id="universe"
+            aria-label="Nuestra galaxia"
+        >
+
+            <!-- Canvas de la galaxia -->
+            <canvas
+                id="galaxyCanvas"
+                aria-label="Galaxia de partículas con un corazón"
+            ></canvas>
+
+
+            <!-- Frases que rodean la galaxia -->
+            <div class="orbit-labels" aria-hidden="true">
+
+                <span>Mi niña hermosha 💗</span>
+
+                <span>Eresh maravillosa</span>
+
+                <span>Te adoro musho💗</span>
+
+                <span>El amor de mi vida</span>
+
+                <span>Mi princhecha pechocha :3</span>
+
+                <span>Felizh navidad 💗</span>
+
+                <span>7 meshes juntos</span>
+
+            </div>
+
+
+            <!-- Decoraciones -->
+            <div class="decor decor-one" aria-hidden="true">♥</div>
+
+            <div class="decor decor-two" aria-hidden="true">✦</div>
+
+            <div class="decor decor-three" aria-hidden="true">♡</div>
+
+            <div class="decor decor-four" aria-hidden="true">✧</div>
+
+
+            <!-- TARJETAS DE MENSAJES -->
+            <div class="message-buttons">
+                <button class="message-button" data-message="0">
+                    <img src="assets/img/nataly2.jpeg" alt="Nataly 2">
+                </button>
+
+                <button class="message-button" data-message="1">
+                    <img src="assets/img/nataly3.jpeg" alt="Nataly 3">
+                </button>
+
+                <button class="message-button" data-message="2">
+                    <img src="assets/img/nataly1.jpeg" alt="Nataly 1">
+                </button>
+            </div>
+
+
+            <!-- BOTÓN DE MÚSICA -->
+            <button
+                class="music-button"
+                id="musicButton"
+                aria-label="Activar música"
+            >
+                ♫ <span>Música</span>
+            </button>
+
+
+            <p class="universe-hint">
+                Toca una tarjeta para descubrir tu mensaje
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- VENTANA DE MENSAJES -->
+    <section
+        class="modal is-hidden"
+        id="messageModal"
+        aria-hidden="true"
+    >
+
+        <div
+            class="modal-card"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+        >
+
+            <!-- Cerrar -->
+            <button
+                class="modal-close"
+                id="closeModal"
+                aria-label="Cerrar"
+            >
+                ×
+            </button>
+
+
+            <!-- Ilustración -->
+            <div class="modal-illustration">
+                <img id="modalImage" src="" alt="Foto de Nataly">
+            </div>
+
+
+            <p class="modal-eyebrow">
+                UN MENSAJE ENTRE MILLONES DE ESTRELLAS
+            </p>
+
+
+            <!-- Título -->
+            <h2 id="modalTitle">
+                Amor de mi Vida
+            </h2>
+
+
+            <!-- Mensaje -->
+            <p class="modal-copy" id="modalCopy">
+            </p>
+
+
+            <!-- Volver -->
+            <button class="secondary-button" id="backButton">
+                VOLVER <span>♥</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MÚSICA -->
+    <audio
+        id="backgroundMusic"
+        src="assets/music/cancion.mp3"
+        loop
+        preload="none"
+    ></audio>
+
+
+    <!-- JAVASCRIPT PRINCIPAL -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
